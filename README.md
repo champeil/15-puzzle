@@ -4,6 +4,8 @@
 
 # 15-Puzzle Optimal Solver
 
+![15-Puzzle](docs/intro.png)
+
 Exact solver for the 15-puzzle, built for the make.fun brief
 "15-Puzzle Speedrun: Fastest Optimal Solver Wins" and kept as a reusable
 local solver (not submitted).
